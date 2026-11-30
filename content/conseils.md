@@ -21,7 +21,7 @@ plus de difficultés. Chaque réponse est accompagnée d'une explication.
 
 **[Télécharger l'application sur Google Play](https://play.google.com/store/apps/details?id=com.hasakistudio.examencivique)**
 
-*Version iPhone bientôt disponible sur l'App Store.*
+**[Télécharger l'application sur l'App Store](https://apps.apple.com/app/id6804383682)**
 
 ## Ce qu'est l'examen civique
 
